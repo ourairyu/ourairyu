@@ -1,4 +1,76 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom"><generator uri="http://jekyllrb.com" version="3.0.3">Jekyll</generator><link href="https://ourai.ws/atom.xml" rel="self" type="application/atom+xml" /><link href="https://ourai.ws/" rel="alternate" type="text/html" /><updated>2026-11-30T08:48:29+08:00</updated><id>https://ourai.ws/</id><title>欧雷流</title><subtitle>我叫欧雷，是一个出生于上世纪 80 年代的理想主义叛逆青年。喜欢日本，热爱咖啡，善于总结。这里有我对技术和语言的研究，也有对世界和生活的思考。</subtitle><author><name>欧雷</name><email>ourairyu@gmail.com</email><uri>https://ourai.ws/</uri></author><entry><title>我的 AI 外包实战：用数字员工做项目的一人公司</title><link href="https://ourai.ws/posts/summary-of-ai-native-software-outsourcing-project-experience/" rel="alternate" type="text/html" title="我的 AI 外包实战：用数字员工做项目的一人公司" /><published>2026-11-28T20:19:38+08:00</published><updated>2026-11-28T20:19:38+08:00</updated><id>https://ourai.ws/posts/summary-of-ai-native-software-outsourcing-project-experience</id><content type="html" xml:base="https://ourai.ws/posts/summary-of-ai-native-software-outsourcing-project-experience/">&lt;p&gt;虽然软件开发做了十几年，但接外包项目的经历屈指可数，过去小半年时间跟社区小伙伴合作同时搞了两个项目，现于此总结分享下相关经验与思考。&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom"><generator uri="http://jekyllrb.com" version="3.0.3">Jekyll</generator><link href="https://ourai.ws/atom.xml" rel="self" type="application/atom+xml" /><link href="https://ourai.ws/" rel="alternate" type="text/html" /><updated>2026-11-30T21:17:22+08:00</updated><id>https://ourai.ws/</id><title>欧雷流</title><subtitle>我叫欧雷，是一个出生于上世纪 80 年代的理想主义叛逆青年。喜欢日本，热爱咖啡，善于总结。这里有我对技术和语言的研究，也有对世界和生活的思考。</subtitle><author><name>欧雷</name><email>ourairyu@gmail.com</email><uri>https://ourai.ws/</uri></author><entry><title>做自己的第一位客户：一人公司的数据治理公开实践</title><link href="https://ourai.ws/posts/launching-build-in-public-experiment-as-soho-professional/" rel="alternate" type="text/html" title="做自己的第一位客户：一人公司的数据治理公开实践" /><published>2026-11-30T20:33:35+08:00</published><updated>2026-11-30T20:33:35+08:00</updated><id>https://ourai.ws/posts/launching-build-in-public-experiment-as-soho-professional</id><content type="html" xml:base="https://ourai.ws/posts/launching-build-in-public-experiment-as-soho-professional/">&lt;p&gt;在文章《&lt;a href=&quot;/posts/rebranding-my-professional-stuff/&quot;&gt;是时候升级了：从「Coding as Hobby」到「欧雷智造」&lt;/a&gt;》中我正式宣告了自己个人事业涉及范围和文章内容的调整——&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;给自由职业者、超级个体、一人公司、微型企业等提供数据治理与智能化解决方案的自由职业者。&lt;/p&gt;
+  &lt;p&gt;这会涉及到普通人都知道的知识管理、工作流、AI 应用、智能家居等，也会囊括普通人难以理解的更加专业化的事物。&lt;/p&gt;
+  &lt;p&gt;我的目标合作者与客户人群主要是非 IT 行业人员，其次才是 IT 从业者。&lt;/p&gt;
+  &lt;p&gt;随着我职业的变化，公众号理应响应其变化作出调整，内容的打造要匹配上面所描述的。&lt;/p&gt;
+  &lt;footer&gt;欧雷《&lt;cite&gt;&lt;a href=&quot;/posts/rebranding-my-professional-stuff/&quot;&gt;是时候升级了：从「Coding as Hobby」到「欧雷智造」&lt;/a&gt;&lt;/cite&gt;》&lt;/footer&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;我自己就是个实践「一人公司」模式要成为「超级个体」的自由职业者，自身需求就覆盖家庭事务管理、自媒体、独立开发、社群/社区运营等多元化场景，皆需要数据治理与智能化。&lt;/p&gt;
+
+&lt;p&gt;既然我个人事业的服务对象是与我相同或相似的人，那么我能很好地处理自己这些场景的问题的话，就能解决好其他人所遇到的同类场景问题。&lt;/p&gt;
+
+&lt;p&gt;恰好我自己目前积压了一些待解决的数据治理与智能化问题，打算接下来以「Build in Public」的方式新开个系列，来记录我如何处理这类问题及展示我的 SOHO 生活。&lt;/p&gt;
+
+&lt;p&gt;把自己当作我个人事业的第一个客户，我自己就是最生动的服务案例！&lt;/p&gt;
+
+&lt;p&gt;下面大致说说要先着手解决的一些问题。&lt;/p&gt;
+
+&lt;h2 id=&quot;section&quot;&gt;数据归属划分&lt;/h2&gt;
+
+&lt;p&gt;与很多人不同，我为了应对不同领域的信息聚合需求，给自己搞了好几个「马甲」，也就是「数字身份」、「虚拟人格」或者说「persona」，如&lt;a href=&quot;https://my.feishu.cn/docx/XkR3dpzsYoJP3SxHcPyc4lsenNg&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;正人&lt;/a&gt;、&lt;a href=&quot;https://linxoid.com/ourai/&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;欧雷&lt;/a&gt;、&lt;a href=&quot;https://linxoid.com/shuramaru/&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;飛鳥修羅丸&lt;/a&gt;等。&lt;/p&gt;
+
+&lt;p&gt;每个身份又对应着很多账号之类，这就导致我的数据与一般人相比更为碎片化，治理起来复杂度高很多。&lt;/p&gt;
+
+&lt;p&gt;虽说我多年来一直用些许手段去对数据进行拆分与聚合，但仍不够，我连自己有哪些账号都不记得，数据间的打通转换联动也不那么顺畅。&lt;/p&gt;
+
+&lt;p&gt;飞书和 Git 仓库是我现在主要的数据载体，前者用来实时操作与协作，后者则是持久化层；它们之间一定程度打通了，但距离我期望的效果还差很远。&lt;/p&gt;
+
+&lt;p&gt;下文提到的数据处理问题都受到数据归属问题的影响。&lt;/p&gt;
+
+&lt;h2 id=&quot;section-1&quot;&gt;任务数据处理&lt;/h2&gt;
+
+&lt;p&gt;与我相关的任务分纯个人、家庭协作、工作协作三类，分别归属于不同的飞书企业；这些任务默认是不公开的，由于在进行「&lt;a href=&quot;https://o.ourai.ws/&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;欧雷的开放生活实验&lt;/a&gt;」，纯个人的有部分公开出来了。&lt;/p&gt;
+
+&lt;figure&gt;
+  &lt;img src=&quot;/assets/posts/20261130/open-tasks-ca1956040c34933b7a4e26a2fcb4c8c74015739093d4c819cb3629ce0c23298d.jpg&quot; alt=&quot;「欧雷的开放生活实验」生活仪表盘&quot; /&gt;
+  &lt;figcaption&gt;「欧雷的开放生活实验」生活仪表盘&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;p&gt;虽说任务管理是分散到各飞书企业中，但我要想查看自己都有哪些任务时，肯定是要把那些数据聚集到一处才方便，这需要写脚本对数据加工处理。&lt;/p&gt;
+
+&lt;p&gt;另外，还要用任务数据生成可被订阅的 ICS 日历日程供他人使用，比如我老婆。&lt;/p&gt;
+
+&lt;h2 id=&quot;section-2&quot;&gt;财务数据处理&lt;/h2&gt;
+
+&lt;p&gt;跟任务数据类似，财务数据也分了好几类：自己、家庭、父母。其中，自己的又分为个人事业和日常生活两部分，个人事业那部分要算成本与利润。&lt;/p&gt;
+
+&lt;p&gt;除此之外，还涉及到多币种、汇率、其他管理类数据联动等问题，复杂度陡然上升。&lt;/p&gt;
+
+&lt;p&gt;为了做到尽可能每个数字都有迹可循，那些在支付宝、微信、银行卡等其他来源的数据如何方便地提取出来也是个问题。&lt;/p&gt;
+
+&lt;h2 id=&quot;section-3&quot;&gt;自媒体数据处理&lt;/h2&gt;
+
+&lt;p&gt;与任务、财务数据不同的是，自媒体相关数据某种程度上算作业务数据范畴，理论上会有更多的数据表关联关系和自动化操作。&lt;/p&gt;
+
+&lt;p&gt;过去一段时间，我已经弄了一套基础的多维表格数据表出来：&lt;/p&gt;
+
+&lt;figure&gt;
+  &lt;img src=&quot;/assets/posts/20261130/business-dashboard-9e531b258430c4864e54f492949938aa9ebcea47190bf013c5b5ee00a888dc7b.jpg&quot; alt=&quot;家庭资源计划业务管理&quot; /&gt;
+  &lt;figcaption&gt;家庭资源计划业务管理&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;p&gt;但目前这些数据都是人工手动录入的，每发表一篇文章、一个笔记什么的都要录入好几条数据，还有发内容到好几个第三方平台也都仍是人工，很是消耗时间精力。&lt;/p&gt;
+
+&lt;p&gt;这类事情应当尽量交给自动化脚本和智能体去做，把我从低价值重复性劳动中解放出来！&lt;/p&gt;
+
+&lt;h2 id=&quot;section-4&quot;&gt;结语&lt;/h2&gt;
+
+&lt;p&gt;上文所述几方面问题，是我近期需要尽快解决的，同时也是大多自由职业者或做副业的人普遍会遇到的问题，我将在后续新开的系列中介绍自己是如何解决所遇到的具体问题的。&lt;/p&gt;
+
+&lt;p&gt;在解决这些问题时，也顺便改进下文章《&lt;a href=&quot;/posts/summary-of-ai-native-software-outsourcing-project-experience/&quot;&gt;我的 AI 外包实战：用数字员工做项目的一人公司&lt;/a&gt;》中所提方案的不完善之处。&lt;/p&gt;</content><author><name>欧雷</name><email>ourairyu@gmail.com</email><uri>https://ourai.ws/</uri></author><category term="life-hacking" /><category term="job" /><category term="opc" /><summary>在文章《是时候升级了：从「Coding as Hobby」到「欧雷智造」》中我正式宣告了自己个人事业涉及范围和文章内容的调整——</summary></entry><entry><title>我的 AI 外包实战：用数字员工做项目的一人公司</title><link href="https://ourai.ws/posts/summary-of-ai-native-software-outsourcing-project-experience/" rel="alternate" type="text/html" title="我的 AI 外包实战：用数字员工做项目的一人公司" /><published>2026-11-28T20:19:38+08:00</published><updated>2026-11-28T20:19:38+08:00</updated><id>https://ourai.ws/posts/summary-of-ai-native-software-outsourcing-project-experience</id><content type="html" xml:base="https://ourai.ws/posts/summary-of-ai-native-software-outsourcing-project-experience/">&lt;p&gt;虽然软件开发做了十几年，但接外包项目的经历屈指可数，过去小半年时间跟社区小伙伴合作同时搞了两个项目，现于此总结分享下相关经验与思考。&lt;/p&gt;
 
 &lt;h2 id=&quot;section&quot;&gt;用飞书管理协作&lt;/h2&gt;
 
@@ -587,14 +659,4 @@
   &lt;footer&gt;来自豆包的概要&lt;/footer&gt;
 &lt;/blockquote&gt;
 
-&lt;p&gt;本文的完整内容发布在&lt;a href=&quot;https://www.yuque.com/ourai/kqx2ue/sbgm121dx0gktmcw&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;语雀&lt;/a&gt;、&lt;a href=&quot;https://xiaobot.net/post/221c8dba-c52e-4874-85ff-e727481b754b&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;小报童&lt;/a&gt;和&lt;a href=&quot;https://mp.weixin.qq.com/s/Txc3klTEzr8hXHONpeRL9w&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;微信公众号&lt;/a&gt;上，打包进专栏/合集中买断制出售；关于价格、大致内容范围以及适合人群等，请见&lt;a href=&quot;https://2bfree.ourai.ws&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;该文章系列的介绍页&lt;/a&gt;。&lt;/p&gt;</content><author><name>欧雷</name><email>ourairyu@gmail.com</email><uri>https://ourai.ws/</uri></author><category term="life-engineering" /><category term="efficiency-improvement" /><summary>本文是付费文章系列「破局之路」的第 36 篇正式文章，主要讲述以下内容——</summary></entry><entry><title>明确使命愿景，夯实银湖创联发展根基</title><link href="https://ourai.ws/posts/the-core-framework-of-yinhu-freedom-community/" rel="alternate" type="text/html" title="明确使命愿景，夯实银湖创联发展根基" /><published>2026-02-16T16:11:59+08:00</published><updated>2026-02-16T16:11:59+08:00</updated><id>https://ourai.ws/posts/the-core-framework-of-yinhu-freedom-community</id><content type="html" xml:base="https://ourai.ws/posts/the-core-framework-of-yinhu-freedom-community/">&lt;p&gt;本文是付费文章系列「&lt;a href=&quot;https://2bfree.ourai.ws&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;破局之路&lt;/a&gt;」的第 35 篇正式文章，主要讲述以下内容——&lt;/p&gt;
-
-&lt;blockquote&gt;
-  &lt;p&gt;我这个月复盘了 1 月的目标，发现执行不到位，容易跑偏、没抓重点、低估难度。于是决定 2 月集中精力推进银湖创联，重点做体系化、网络化。&lt;/p&gt;
-  &lt;p&gt;我把银湖创联定位成合规的类 DAO 社区，先升级门槛：明确成员身份，关了随意进群的通道，合作也要先成为成员。同时加了邮箱、问卷等反馈渠道，方便大家监督提意见。&lt;/p&gt;
-  &lt;p&gt;我还梳理了社区的使命、愿景和价值观，搭起组织框架。接下来要落地数字银湖平台，用游戏化思路做去中心化应用，也在构思 LinXoid 协议，打通个人与社区。&lt;/p&gt;
-  &lt;p&gt;在 VUCA 和 AI 时代，我靠自己的使命、愿景稳住节奏，不被外界带偏。接下来会把这套去中心化思路用在银湖创联、欧雷宇宙等项目上，和大家一起把理想变成现实。&lt;/p&gt;
-  &lt;footer&gt;来自豆包的概要&lt;/footer&gt;
-&lt;/blockquote&gt;
-
-&lt;p&gt;本文的完整内容发布在&lt;a href=&quot;https://www.yuque.com/ourai/kqx2ue/pw1ah6bmqgwi9qn1&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;语雀&lt;/a&gt;、&lt;a href=&quot;https://xiaobot.net/post/500399d7-0428-4d52-a7fa-2286529f3dd2&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;小报童&lt;/a&gt;和&lt;a href=&quot;https://mp.weixin.qq.com/s/9NXnv5IYvF1aC3TFQSU1hQ&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;微信公众号&lt;/a&gt;上，打包进专栏/合集中买断制出售；关于价格、大致内容范围以及适合人群等，请见&lt;a href=&quot;https://2bfree.ourai.ws&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;该文章系列的介绍页&lt;/a&gt;。&lt;/p&gt;</content><author><name>欧雷</name><email>ourairyu@gmail.com</email><uri>https://ourai.ws/</uri></author><category term="web-3" /><summary>本文是付费文章系列「破局之路」的第 35 篇正式文章，主要讲述以下内容——</summary></entry></feed>
+&lt;p&gt;本文的完整内容发布在&lt;a href=&quot;https://www.yuque.com/ourai/kqx2ue/sbgm121dx0gktmcw&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;语雀&lt;/a&gt;、&lt;a href=&quot;https://xiaobot.net/post/221c8dba-c52e-4874-85ff-e727481b754b&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;小报童&lt;/a&gt;和&lt;a href=&quot;https://mp.weixin.qq.com/s/Txc3klTEzr8hXHONpeRL9w&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;微信公众号&lt;/a&gt;上，打包进专栏/合集中买断制出售；关于价格、大致内容范围以及适合人群等，请见&lt;a href=&quot;https://2bfree.ourai.ws&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;该文章系列的介绍页&lt;/a&gt;。&lt;/p&gt;</content><author><name>欧雷</name><email>ourairyu@gmail.com</email><uri>https://ourai.ws/</uri></author><category term="life-engineering" /><category term="efficiency-improvement" /><summary>本文是付费文章系列「破局之路」的第 36 篇正式文章，主要讲述以下内容——</summary></entry></feed>
