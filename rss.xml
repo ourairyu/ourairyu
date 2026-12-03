@@ -6,10 +6,167 @@
     <description>我叫欧雷，是一个出生于上世纪 80 年代的理想主义叛逆青年。喜欢日本，热爱咖啡，善于总结。这里有我对技术和语言的研究，也有对世界和生活的思考。</description>
     <link>https://ourai.ws/</link>
     <atom:link href="https://ourai.ws/rss.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Thu, 03 Dec 2026 00:24:50 +0800</pubDate>
-    <lastBuildDate>Thu, 03 Dec 2026 00:24:50 +0800</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 10:54:12 +0800</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:54:12 +0800</lastBuildDate>
     <language>zh-CN</language>
     <generator>Jekyll v3.0.3</generator>
+    
+      <item>
+        <title>没有数据勿谈智能：揭秘我的数据底座</title>
+        
+          <dc:creator>欧雷</dc:creator>
+          <author>欧雷</author>
+        
+        <description>&lt;p&gt;在 AI 的使用已经较为普及的当下，与这「盛况」相左的是，用 AI 的人中有相当一部分对其认知有较大误区，以为它是万能的，可以像魔术师、神明一样只要自己许了愿就能变出来。&lt;/p&gt;
+
+&lt;p&gt;对 AI 的正确认知应该是——本质只是个很强的计算装置，于使用者而言仅起到加速器、放大器的作用。&lt;/p&gt;
+
+&lt;p&gt;既然要计算，就得输入给它计算所需的原材料，在那名为「模型」的黑盒内经过一番处理后输出结果，而「原材料」就是数据——这才是真正用好 AI 的关键，是该被重视的！&lt;/p&gt;
+
+&lt;p&gt;没有数据，就没有智能。&lt;/p&gt;
+
+&lt;p&gt;每个想要用好 AI 的人，尤其是自由职业者等搞个人事业的，都应该有意识地积累自己的数据资产，并在适当时机做进一步的提炼加工，那么要先搭建自己的数据底座。&lt;/p&gt;
+
+&lt;p&gt;下面就来说说我的数据底座是怎样的。&lt;/p&gt;
+
+&lt;h2 id=&quot;section&quot;&gt;底座构成&lt;/h2&gt;
+
+&lt;p&gt;简单来说，我的数据底座由三部分组成：&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;交互层——直接与人类接触处理数据的手段；&lt;/li&gt;
+  &lt;li&gt;持久层——将数据「永久」存储下来的方案；&lt;/li&gt;
+  &lt;li&gt;规范层——定义数据该如何排列组合的规则。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;section-1&quot;&gt;交互层&lt;/h3&gt;
+
+&lt;p&gt;我的话，目前在数据使用上分两大场景，不同场景所用手段不同：&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;注重实时性及会与他人协作或共享数据时用飞书套件，核心是知识库、多维表格、云文档，尤其是多维表格；&lt;/li&gt;
+  &lt;li&gt;无需通过互联网给他人看的数据都是作为文件存放在电脑上，通常是用 VS Code 或智能体按照数据规范去操作，眼下用 VS Code 多一些。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;关于在线协作场景，我为啥选择飞书，而不是 Google、Notion、钉钉、企业微信等其他产品？&lt;/p&gt;
+
+&lt;p&gt;无论是个人事业还是个人社区，虽说我有心要全球化发展，但当前所面向的是国内人群，Google、Notion 这类访问会存在障碍且相对小众的首先要排除。&lt;/p&gt;
+
+&lt;p&gt;至于钉钉、企业微信这些，它们对没有经营实体的人而言，要么数据权限粒度较粗，要么不那么开放、灵活，产品使用体验也没那么好，再就是对 AI 的拥抱融入上比较落后。&lt;/p&gt;
+
+&lt;p&gt;正如《&lt;a href=&quot;/posts/summary-of-ai-native-software-outsourcing-project-experience/&quot;&gt;我的 AI 外包实战：用数字员工做项目的一人公司&lt;/a&gt;》中所介绍的那样：&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;飞书的数据权限粒度设计可让我将知识库、多维表格、云文档跟飞书群搭配进行批量权限控制，以达到与特定人员在线协作、售卖付费内容合集等目的；&lt;/li&gt;
+  &lt;li&gt;飞书的开放 API、CLI 可借助自建应用、群机器人打通其他数据源与服务，使自动化流水线能够无限扩展，为接入智能化系统留下了扣子。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;反观企业微信，纵使它与微信融合得最好，最有利于社群智能运营，但要运转起来需要具有经营实体、组织认证、线上服务域名，每一项都将个人事业刚起步的人拦在门外。&lt;/p&gt;
+
+&lt;p&gt;综合来看，飞书最能匹配我的需求，且不用花一分钱。&lt;/p&gt;
+
+&lt;h3 id=&quot;section-2&quot;&gt;持久层&lt;/h3&gt;
+
+&lt;p&gt;一般来说，承担持久层职责的是数据库，但我不喜欢数据库，我希望数据最终是以人类易理解、可任意编辑修改的状态保存下来，符合这条件的就是常规的文本、图片、视频等文件。&lt;/p&gt;
+
+&lt;p&gt;要让这些文件支持版本化，对文件的内容变化进行追踪，那么 Git 就是最佳选择——Git 仓库是我数据底座持久层的基础，每个 Git 仓库都是一个数据库，同时也是知识库。&lt;/p&gt;
+
+&lt;p&gt;除了音视频之外，几乎所有由我产生且不想丢失的数据都会变成文件并用 Git 仓库版本化追踪，然后推送到内网的 Gitea 以及外网的 GitLab 和 GitHub 做多方备份。&lt;/p&gt;
+
+&lt;figure&gt;
+  &lt;img src=&quot;/assets/posts/20261203/git-repo-backup-929f414d6dd4ccdedda282265b2ac64151c35b41bc702612deaa620bf78c0a7e.jpg&quot; alt=&quot;Git 仓库存储与备份&quot; /&gt;
+  &lt;figcaption&gt;Git 仓库存储与备份&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;p&gt;由我产生的音视频文件就算其本身不放进 Git 仓库，但若是会议、谈话、自媒体创作等，可将内容提取成文本文件，关键画面截图留存，再把这些存入 Git 仓库。&lt;/p&gt;
+
+&lt;p&gt;虽然将音视频的多维度信息压缩到只剩语言文字这一个维度，但对于语义理解、知识建模这些后续的数据加工处理已然足够。&lt;/p&gt;
+
+&lt;p&gt;不管数据交互层是什么，最后都要全部存放在 Git 仓库中。&lt;/p&gt;
+
+&lt;h3 id=&quot;section-3&quot;&gt;规范层&lt;/h3&gt;
+
+&lt;p&gt;如果文件在 Git 仓库中没有任何约束地随意存放，那就无法进行数据加工，更称不上是数据库、知识库了，我用来管理文件的一套规则是自创的名为「&lt;a href=&quot;https://qiidb.github.io/&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;QiiDB&lt;/a&gt;」的数据规范。&lt;/p&gt;
+
+&lt;p&gt;通过文件夹的层级控制去表达数据的「集合」、「记录」等概念：&lt;/p&gt;
+
+&lt;figure class=&quot;highlight&quot;&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot; data-lang=&quot;text&quot;&gt;&lt;span&gt;&lt;/span&gt;ROOT_DIR/集合/记录
+ROOT_DIR/类别/集合/记录&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;code&gt;集合&lt;/code&gt; 是一个以英文单词的复数形式命名的文件夹，如 &lt;code&gt;posts&lt;/code&gt;；&lt;code&gt;记录&lt;/code&gt; 是一个遵从一定规则的可多层级的文件夹，如 &lt;code&gt;2022/09/27-155519&lt;/code&gt;。&lt;/p&gt;
+
+&lt;p&gt;&lt;code&gt;记录&lt;/code&gt; 文件夹下的文件规则为——&lt;/p&gt;
+
+&lt;p&gt;事物的定义可以是一体化的 &lt;code&gt;entity.yml&lt;/code&gt;（旧为 &lt;code&gt;metadata.yml&lt;/code&gt;），也可是以 &lt;code&gt;basic.yml&lt;/code&gt; 作为基础信息而将额外信息拆分成多个 YAML 文件。&lt;/p&gt;
+
+&lt;p&gt;无论是 &lt;code&gt;entity.yml&lt;/code&gt; 还是 &lt;code&gt;basic.yml&lt;/code&gt;，都被认为是「主描述文件」。&lt;/p&gt;
+
+&lt;p&gt;若某个属性是文本且内容较多，甚至是富文本，最好以属性名作为文件名将内容存放在 Markdown 文件中。&lt;/p&gt;
+
+&lt;p&gt;除了单纯拆分文件之外，还可建立子文件夹进一步组织更为复杂的属性描述作为 &lt;code&gt;basic.yml&lt;/code&gt; 的扩展补充。&lt;/p&gt;
+
+&lt;p&gt;当被拆分的文件或子文件夹与「主描述文件」中的属性同名时会进行覆盖；&lt;code&gt;readme.md&lt;/code&gt; 文件会作为 &lt;code&gt;content&lt;/code&gt; 属性。&lt;/p&gt;
+
+&lt;p&gt;以我实际的个人项目《&lt;a href=&quot;https://s.ourai.ws/projects/lw03w5pc/&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;家庭数据中心一期&lt;/a&gt;》的说明为例，在 Git 仓库中的文件目录结构是：&lt;/p&gt;
+
+&lt;figure&gt;
+  &lt;img src=&quot;/assets/posts/20261203/qiidb-directory-339bbdb3c7af7ad911a13586229c60d1dc514a4a3bce6ea333ea509be2881b8a.jpg&quot; alt=&quot;用 QiiDB 定义一个「项目」&quot; /&gt;
+  &lt;figcaption&gt;用 QiiDB 定义一个「项目」&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;p&gt;把这些文件的内容综合起来看的话，就完整地描述了一个「项目」都包含了哪些信息。&lt;/p&gt;
+
+&lt;p&gt;当然，为了更方便、更好地基于 QiiDB 数据规范进行数据加工处理，我开发了配套的工具套件——&lt;a href=&quot;https://knosysio.github.io/&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;KnoSys&lt;/a&gt;。&lt;/p&gt;
+
+&lt;h2 id=&quot;section-4&quot;&gt;数据流转&lt;/h2&gt;
+
+&lt;p&gt;在上文所说的几个数据底座构成要素之间流转的数据，要尽可能自动化地流动起来，我目前主要用到了：&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;KnoSys——处理按 QiiDB 数据规范进行管理的 Git 仓库中的文件；&lt;/li&gt;
+  &lt;li&gt;Larknosys——把飞书知识库、多维表格、云文档上的数据按 QiiDB 数据规范持久化（备份）为文件；&lt;/li&gt;
+  &lt;li&gt;Git Hooks——在本地电脑 Git 仓库中提交文件时以变动的文件作为数据源做些额外处理；&lt;/li&gt;
+  &lt;li&gt;GitHub Actions——在 GitHub 上的 Git 仓库接收到文件推送、定时执行、手动触发或来自其他仓库的通知信号时做些数据加工处理。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;以使用飞书知识库、多维表格、云文档协作，并备份存在于它们上的数据为例：&lt;/p&gt;
+
+&lt;figure&gt;
+  &lt;img src=&quot;/assets/posts/20261203/back-up-lark-data-with-ligdomain-8667f070fefa00505bb554cc2fe45740013aecee65fd4ae3a1e2876256d78920.jpg&quot; alt=&quot;用轻域备份飞书数据&quot; /&gt;
+  &lt;figcaption&gt;用轻域备份飞书数据&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;p&gt;其中，接入&lt;a href=&quot;https://ligdomain.feishu.cn/wiki/Fx06wzoQNimQX0kEExkcoYSFngb&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;轻域&lt;/a&gt;那部分就是在 GitHub 上的 Git 仓库中创建了个定时执行备份的 GitHub Actions 工作流，该工作流中用 Larknosys 把飞书上的数据拉取下来保存成符合 QiiDB 数据规范的文件。&lt;/p&gt;
+
+&lt;figure&gt;
+  &lt;img src=&quot;/assets/posts/20261203/lark-backup-repo-2716eaf5fad4ed0761d2aced883b50200ef6f68df959ab6852776db4ec3c2219.jpg&quot; alt=&quot;已备份的飞书数据&quot; /&gt;
+  &lt;figcaption&gt;已备份的飞书数据&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;p&gt;如此一来，就不必担心因为飞书出现什么问题而导致重要数据丢失。&lt;/p&gt;
+
+&lt;p&gt;由于我的实际应用场景涉及到多身份、多账号、多仓库数据同步、网站发布等，总的数据流较为复杂，日后在具体案例中再做说明。&lt;/p&gt;
+
+&lt;h2 id=&quot;section-5&quot;&gt;结语&lt;/h2&gt;
+
+&lt;p&gt;本文介绍了我的数据底座的大体形态，之所以在这新开的 SOHO 系列第一篇来讲它，是因为我日常生活、工作是构建在这一套基础设施之上的，之后的文章也是围绕着它来展开。&lt;/p&gt;
+
+&lt;p&gt;任何自由职业者、超级个体、一人公司、微型企业等都能够参考文中所述内容来搭建自己的数据底座，有需要讨论、咨询与协助的话可以联系我。&lt;/p&gt;
+</description>
+        <pubDate>Thu, 03 Dec 2026 10:17:07 +0800</pubDate>
+        <link>https://ourai.ws/posts/introducing-my-data-foundation/</link>
+        <guid isPermaLink="true">https://ourai.ws/posts/introducing-my-data-foundation/</guid>
+        
+        <category>life</category>
+        
+        
+        <category>life-hacking</category>
+        
+        <category>job</category>
+        
+        <category>opc</category>
+        
+      </item>
     
       <item>
         <title>做自己的第一位客户：一人公司的数据治理公开实践</title>
@@ -875,38 +1032,6 @@
         <category>life-engineering</category>
         
         <category>artificial-intelligence</category>
-        
-        <category>efficiency-improvement</category>
-        
-      </item>
-    
-      <item>
-        <title>数字仓鼠症 20 年，我走出了专属数据治理之道</title>
-        
-          <dc:creator>欧雷</dc:creator>
-          <author>欧雷</author>
-        
-        <description>&lt;p&gt;本文是付费文章系列「&lt;a href=&quot;https://2bfree.ourai.ws&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;破局之路&lt;/a&gt;」的第 36 篇正式文章，主要讲述以下内容——&lt;/p&gt;
-
-&lt;blockquote&gt;
-  &lt;p&gt;春节这快两周时间，我基本没休息，全在忙活飞书知识库备份、数据清洗转 QiiDB，打磨数据架构和自动化流程。&lt;/p&gt;
-  &lt;p&gt;我有 20 年「数字仓鼠症」，还按不同人格、组织等拆出多个数据空间，数据复杂到严重影响效率！&lt;/p&gt;
-  &lt;p&gt;这些年我自研了 QiiDB、KnoSys 等一整套去中心化数据方案，打通飞书，把数据牢牢握在自己手里；这套方案是全局式解决问题，低成本又适配超级个体、小微团队和青年社区/组织。&lt;/p&gt;
-  &lt;p&gt;我准备 3 月推出打通飞书的品牌版，靠 AI 做了策划、搭了官网，践行一场我 + AI 的创业实验。&lt;/p&gt;
-  &lt;p&gt;AI 时代抹平了专业门槛，正是超级个体抢占生态位的好时机，跟上变化才能不被时代抛下！&lt;/p&gt;
-  &lt;footer&gt;来自豆包的概要&lt;/footer&gt;
-&lt;/blockquote&gt;
-
-&lt;p&gt;本文的完整内容发布在&lt;a href=&quot;https://www.yuque.com/ourai/kqx2ue/sbgm121dx0gktmcw&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;语雀&lt;/a&gt;、&lt;a href=&quot;https://xiaobot.net/post/221c8dba-c52e-4874-85ff-e727481b754b&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;小报童&lt;/a&gt;和&lt;a href=&quot;https://mp.weixin.qq.com/s/Txc3klTEzr8hXHONpeRL9w&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;微信公众号&lt;/a&gt;上，打包进专栏/合集中买断制出售；关于价格、大致内容范围以及适合人群等，请见&lt;a href=&quot;https://2bfree.ourai.ws&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;该文章系列的介绍页&lt;/a&gt;。&lt;/p&gt;
-</description>
-        <pubDate>Mon, 02 Mar 2026 18:15:08 +0800</pubDate>
-        <link>https://ourai.ws/posts/data-governance-for-solopreneurs/</link>
-        <guid isPermaLink="true">https://ourai.ws/posts/data-governance-for-solopreneurs/</guid>
-        
-        <category>life</category>
-        
-        
-        <category>life-engineering</category>
         
         <category>efficiency-improvement</category>
         
