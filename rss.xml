@@ -6,10 +6,42 @@
     <description>我叫欧雷，是一个出生于上世纪 80 年代的理想主义叛逆青年。喜欢日本，热爱咖啡，善于总结。这里有我对技术和语言的研究，也有对世界和生活的思考。</description>
     <link>https://ourai.ws/</link>
     <atom:link href="https://ourai.ws/rss.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Tue, 08 Dec 2026 00:39:14 +0800</pubDate>
-    <lastBuildDate>Tue, 08 Dec 2026 00:39:14 +0800</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 08:37:13 +0800</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:37:13 +0800</lastBuildDate>
     <language>zh-CN</language>
     <generator>Jekyll v3.0.3</generator>
+    
+      <item>
+        <title>自媒体「百日连更挑战」落败</title>
+        
+          <dc:creator>欧雷</dc:creator>
+          <author>欧雷</author>
+        
+        <description>&lt;p&gt;本文是付费文章系列「&lt;a href=&quot;https://2bfree.ourai.ws&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;破局之路&lt;/a&gt;」的第 41 篇正式文章，主要讲述以下内容——&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;软件外包项目脱手后，一开始在家特别容易摆烂，沙发和床上一躺就消磨大把时间，打算靠通勤一段时间来恢复下状态。&lt;/p&gt;
+  &lt;p&gt;后来看到一篇文章点醒我，不一定非要跑出去咖啡馆办公，家里不同区域可以划分用途；我起床就进书房，用咖啡切换工作模式，靠空间帮自己区分工作和休息。&lt;/p&gt;
+  &lt;p&gt;我还搞了个自媒体百日连更，想公开输出打造业务，可只坚持两周就放弃了；一方面笔记被限流，另一方面天天赶更新，就没时间做开发和业务迭代。&lt;/p&gt;
+  &lt;p&gt;于是我调整思路，先放轻线上流量，转而着力线下关系；线下更容易建立信任，也更有机会碰到 B 端客户。&lt;/p&gt;
+  &lt;p&gt;回想十多年职业经历，现在很多 AI 玩法我早有接触；风口机会确实不少，但困住我的其实是自己，行动力不足、不够专注，这得慢慢改，抓住窗口期继续往前走。&lt;/p&gt;
+  &lt;footer&gt;来自豆包的概要&lt;/footer&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;本文的完整内容发布在&lt;a href=&quot;https://www.yuque.com/ourai/kqx2ue/esobu1a4t6vr74ok&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;语雀&lt;/a&gt;、&lt;a href=&quot;https://xiaobot.net/post/28f6cd59-8784-494e-9e7b-a58f69ee8fdc&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;小报童&lt;/a&gt;和&lt;a href=&quot;https://mp.weixin.qq.com/s/T9n3JhAid2ZlhXPDtOwLfw&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;微信公众号&lt;/a&gt;上，打包进专栏/合集中买断制出售；关于价格、大致内容范围以及适合人群等，请见&lt;a href=&quot;https://2bfree.ourai.ws&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;该文章系列的介绍页&lt;/a&gt;。&lt;/p&gt;
+</description>
+        <pubDate>Tue, 08 Dec 2026 07:06:21 +0800</pubDate>
+        <link>https://ourai.ws/posts/concluding-regaining-the-feel-for-getting-things-done-phase/</link>
+        <guid isPermaLink="true">https://ourai.ws/posts/concluding-regaining-the-feel-for-getting-things-done-phase/</guid>
+        
+        <category>life</category>
+        
+        
+        <category>life-hacking</category>
+        
+        <category>opc</category>
+        
+      </item>
     
       <item>
         <title>没有数据勿谈智能：揭秘我的数据底座</title>
@@ -1000,40 +1032,6 @@ ROOT_DIR/类别/集合/记录&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
         
         
         <category>artificial-intelligence</category>
-        
-      </item>
-    
-      <item>
-        <title>不务正业？我的家庭服务器藏着 AI 创业新思路！</title>
-        
-          <dc:creator>欧雷</dc:creator>
-          <author>欧雷</author>
-        
-        <description>&lt;p&gt;本文是付费文章系列「&lt;a href=&quot;https://2bfree.ourai.ws&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;破局之路&lt;/a&gt;」的第 37 篇正式文章，主要讲述以下内容——&lt;/p&gt;
-
-&lt;blockquote&gt;
-  &lt;p&gt;三月我主要忙了俩事——&lt;/p&gt;
-  &lt;p&gt;一是把搁置的家庭服务器从 v0.2 升级到 v0.5，靠 AI 工具搞定了网络、NAS 这些难题，虽然被说不务正业，但这其实和我的业务路线相关，目标 v1.0 还要做智能家居管理这些。&lt;/p&gt;
-  &lt;p&gt;二是找了 3 个附近的人调研数据治理服务需求，为后续定价打磨方案做准备。&lt;/p&gt;
-  &lt;p&gt;🦞破圈成了我的契机，我花 24 小时部署了 OpenClaw，还在银湖策划了名为「🦞聊」的 AI 普及活动，飞书的相关跟进也利好我的业务。&lt;/p&gt;
-  &lt;p&gt;回想 2026 首季，发现计划跑偏了，之前铺的摊子太大，接下来会设中短期目标，边走边看，做事也更专注。&lt;/p&gt;
-  &lt;footer&gt;来自豆包的概要&lt;/footer&gt;
-&lt;/blockquote&gt;
-
-&lt;p&gt;本文的完整内容发布在&lt;a href=&quot;https://www.yuque.com/ourai/kqx2ue/gfrhkoul6qse5zr3&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;语雀&lt;/a&gt;、&lt;a href=&quot;https://xiaobot.net/post/8eb75da8-b4d1-4abd-8b08-b0f60caafa0f&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;小报童&lt;/a&gt;和&lt;a href=&quot;https://mp.weixin.qq.com/s/h3W2Hu7YKesCig8zR_Ih9g&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;微信公众号&lt;/a&gt;上，打包进专栏/合集中买断制出售；关于价格、大致内容范围以及适合人群等，请见&lt;a href=&quot;https://2bfree.ourai.ws&quot; target=&quot;_blank&quot; rel=&quot;external nofollow&quot;&gt;该文章系列的介绍页&lt;/a&gt;。&lt;/p&gt;
-</description>
-        <pubDate>Sat, 04 Apr 2026 14:38:52 +0800</pubDate>
-        <link>https://ourai.ws/posts/home-server-as-digital-life-infrastructure/</link>
-        <guid isPermaLink="true">https://ourai.ws/posts/home-server-as-digital-life-infrastructure/</guid>
-        
-        <category>life</category>
-        
-        
-        <category>life-engineering</category>
-        
-        <category>artificial-intelligence</category>
-        
-        <category>efficiency-improvement</category>
         
       </item>
     
